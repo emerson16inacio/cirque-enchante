@@ -1,0 +1,94 @@
+PASTA DE ÍCONES (assets/icons)
+
+Os 73 ícones PNG ficam organizados nas subpastas armas_ataques, melhorias_level_up,
+itens_doceiro, sinergias e coletaveis_hud. O jogo já carrega esses arquivos e os
+usa nas cartas, no Lobby, na Esfera Mágica, nos itens coletáveis, na HUD e no
+botão de pausa.
+
+Os nomes dos arquivos são descritivos (por exemplo,
+armas_ataques/lanterna_estroboscopica.png), não iguais às chaves internas da
+tabela abaixo. O mapeamento está em src/06_motor_atributos_armas.js; preserve
+os nomes e subpastas ao substituir uma imagem. Para incluir um ícone novo,
+adicione também seu mapeamento nesse arquivo.
+
+A versão em pastas (index.html) lê os PNGs de assets/icons. A versão
+independente em dist incorpora os ícones no próprio HTML. Se um arquivo faltar,
+o jogo usa o emoji/desenho de fallback; itens sem ícone próprio tentam usar o
+ícone da primeira tag.
+
+Chave interna -> o que é
+
+w-whip.png  ->  Arma: Chicote Espectral
+w-holy.png  ->  Arma: Água Benta
+w-cross.png  ->  Arma: Cruz Bumerangue
+w-tele.png  ->  Arma: Onda Telecinética
+w-light.png  ->  Arma: Lanterna Estroboscópica
+w-bell.png  ->  Arma: Sino da Bicicleta
+w-turret.png  ->  Arma: Torre de Pelúcia
+w-mine.png  ->  Arma: Mina de Confete
+w-box.png  ->  Arma: Caixa Surpresa
+p_hp.png  ->  Level-up: Marmita Reforçada
+p_reg.png  ->  Level-up: Descanso
+p_spd.png  ->  Level-up: Pernas Leves
+p_pow.png  ->  Level-up: Fantasia Heróica
+p_asp.png  ->  Level-up: Refri Gelado
+p_crit.png  ->  Level-up: Olho de Águia
+p_arm.png  ->  Level-up: Casaco Grosso
+p_dod.png  ->  Level-up: Reflexos
+p_mel.png  ->  Level-up: Braço Forte
+p_ran.png  ->  Level-up: Boa Mira
+p_ele.png  ->  Level-up: Faísca
+p_eng.png  ->  Level-up: Manual de Truques
+p_luk.png  ->  Level-up: Dedo Cruzado
+p_har.png  ->  Level-up: Bolso Furado
+p_mag.png  ->  Level-up: Saco de Doces
+p_xp.png  ->  Level-up: Curioso
+i-algodao.png  ->  Item: Algodão-Doce
+i-luvas.png  ->  Item: Luvas de Palhaço
+i-estilingue.png  ->  Item: Estilingue
+i-fosforo.png  ->  Item: Caixa de Fósforos
+i-chave.png  ->  Item: Chave Inglesa
+i-trevo.png  ->  Item: Pé de Coelho
+i-tenis.png  ->  Item: Tênis Veloz
+i-ima.png  ->  Item: Ímã de Fliperama
+i-colete.png  ->  Item: Colete Salva-Vidas
+i-pilhas.png  ->  Item: Pilhas Novas
+i-maca.png  ->  Item: Maçã do Amor
+i-pipoca.png  ->  Item: Pipoca Quente
+i-ferro.png  ->  Item: Ferro de Marcar
+i-ingresso.png  ->  Item: Ingresso Dourado
+i-mola.png  ->  Item: Mola Maluca
+i-dente.png  ->  Item: Dente de Plástico
+i-mascara.png  ->  Item: Máscara de Proteção
+i-capa.png  ->  Item: Capa Preta
+i-luneta.png  ->  Item: Luneta Torta
+i-cinto.png  ->  Item: Cinto de Ferramentas
+i-coracao.png  ->  Item: Coração de Pelúcia
+i-fogos.png  ->  Item: Fogos de Artifício
+i-soco.png  ->  Item: Soco Inglês Dourado
+i-roda.png  ->  Item: Roda da Fortuna
+i-tesla.png  ->  Item: Bobina Tesla
+i-presas.png  ->  Item: Presas de Cristal
+i-escudo.png  ->  Item: Escudo de Carrossel
+i-colheita.png  ->  Item: Colheita Sinistra
+i-pata.png  ->  Item: Pata de Gato Preto
+i-mira.png  ->  Item: Mira de Parque de Tiro
+i-mestre.png  ->  Item: Cartola do Mestre
+i-estrela.png  ->  Item: Estrela da Sorte
+i-imortal.png  ->  Item: Coração Imortal
+i-gerador.png  ->  Item: Gerador de Parque
+i-isqueiro.png  ->  Item: Isqueiro Infernal
+i-lata.png  ->  Item: Armadura de Lata
+t-doce.png  ->  Ícone padrão dos itens da tag "doce"
+t-fogo.png  ->  Ícone padrão dos itens da tag "fogo"
+t-circo.png  ->  Ícone padrão dos itens da tag "circo"
+t-mecanico.png  ->  Ícone padrão dos itens da tag "mecanico"
+t-sorte.png  ->  Ícone padrão dos itens da tag "sorte"
+t-vampiro.png  ->  Ícone padrão dos itens da tag "vampiro"
+t-pontaria.png  ->  Ícone padrão dos itens da tag "pontaria"
+t-corrida.png  ->  Ícone padrão dos itens da tag "corrida"
+orb.png  ->  Esfera Mágica (no chão)
+heal.png  ->  Cura/abóbora (no chão)
+candy.png  ->  Doce (moeda)
+xp.png  ->  Cristal de XP
+h.png  ->  Doce Misterioso (level-up de reserva)

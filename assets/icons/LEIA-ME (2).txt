@@ -1,0 +1,15 @@
+ÍCONES DO JOGO — PIXEL ART
+
+Foram extraídos 73 ícones da prancha original.
+Cada arquivo PNG contém somente o quadrado/moldura com o ícone.
+Foram removidos o painel externo, cabeçalhos e legendas.
+O fundo próprio dentro de cada quadrado foi preservado para manter o visual da moldura.
+Categorias:
+- armas_ataques
+- melhorias_level_up
+- itens_doceiro
+- sinergias
+- coletaveis_hud
+
+A atlas_icones_pixel_art_transparente.png reúne os ícones sem legendas e com fundo externo transparente.
+Use os PNGs individuais quando precisar posicionar ou animar cada ícone separadamente.

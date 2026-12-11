@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cirque Enchanté</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Creepster&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+<canvas id="c"></canvas>
+<canvas id="menu-vortex" aria-hidden="true"></canvas>
+<div id="boot" style="position:fixed;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;color:#f3e9d2;font:16px Georgia,serif;z-index:30;pointer-events:none">Preparando o espetáculo…</div>
+<button id="pz" onclick="togglePause()" aria-label="Pausar"><img src="assets/icons/coletaveis_hud/botao_pausa.png" alt="" onerror="this.remove();this.parentElement.textContent='❚❚'"></button>
+<div id="ov"></div>
+<button id="mu" aria-label="Som" onclick="toggleSom()">🔊</button>
+<script src="src/01_setup.js"></script>
+<script src="src/02_config_fases.js"></script>
+<script src="src/03_save.js"></script>
+<script src="src/04_assets.js"></script>
+<script src="src/05_estados_fsm.js"></script>
+<script src="src/06_motor_atributos_armas.js"></script>
+<script src="src/07_calculo_e_logica_loja.js"></script>
+<script src="src/08_doceiro_e_lobby.js"></script>
+<script src="src/09_visuais_chefes.js"></script>
+<script src="src/10_entrada.js"></script>
+<script src="src/11_inimigos_dados.js"></script>
+<script src="src/12_estado_particulas.js"></script>
+<script src="src/13_combate_esfera_levelup.js"></script>
+<script src="src/14_musica.js"></script>
+<script src="src/14_telas_som_feedback.js"></script>
+<script src="src/15_spawn_update.js"></script>
+<script src="src/16_desenho_hud.js"></script>
+<script src="src/18_menu_background.js"></script>
+<script src="src/17_game_loop_dev.js"></script>
+</body>
+</html>

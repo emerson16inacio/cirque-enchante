@@ -1,0 +1,513 @@
+[
+  {
+    "category": "armas_ataques",
+    "name": "chicote_espectral",
+    "file": "armas_ataques/chicote_espectral.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "armas_ataques",
+    "name": "agua_benta",
+    "file": "armas_ataques/agua_benta.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "armas_ataques",
+    "name": "cruz_bumerangue",
+    "file": "armas_ataques/cruz_bumerangue.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "armas_ataques",
+    "name": "onda_telecinetica",
+    "file": "armas_ataques/onda_telecinetica.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "armas_ataques",
+    "name": "lanterna_estroboscopica",
+    "file": "armas_ataques/lanterna_estroboscopica.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "armas_ataques",
+    "name": "sino_da_bicicleta",
+    "file": "armas_ataques/sino_da_bicicleta.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "armas_ataques",
+    "name": "torre_de_pelucia",
+    "file": "armas_ataques/torre_de_pelucia.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "armas_ataques",
+    "name": "mina_de_confete",
+    "file": "armas_ataques/mina_de_confete.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "armas_ataques",
+    "name": "caixa_surpresa",
+    "file": "armas_ataques/caixa_surpresa.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "melhorias_level_up",
+    "name": "marmita_reforcada",
+    "file": "melhorias_level_up/marmita_reforcada.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "melhorias_level_up",
+    "name": "descanso",
+    "file": "melhorias_level_up/descanso.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "melhorias_level_up",
+    "name": "pernas_leves",
+    "file": "melhorias_level_up/pernas_leves.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "melhorias_level_up",
+    "name": "fantasia_heroica",
+    "file": "melhorias_level_up/fantasia_heroica.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "melhorias_level_up",
+    "name": "refri_gelado",
+    "file": "melhorias_level_up/refri_gelado.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "melhorias_level_up",
+    "name": "olho_de_aguia",
+    "file": "melhorias_level_up/olho_de_aguia.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "melhorias_level_up",
+    "name": "casaco_grosso",
+    "file": "melhorias_level_up/casaco_grosso.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "melhorias_level_up",
+    "name": "reflexos",
+    "file": "melhorias_level_up/reflexos.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "melhorias_level_up",
+    "name": "braco_forte",
+    "file": "melhorias_level_up/braco_forte.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "melhorias_level_up",
+    "name": "boa_mira",
+    "file": "melhorias_level_up/boa_mira.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "melhorias_level_up",
+    "name": "faisca",
+    "file": "melhorias_level_up/faisca.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "melhorias_level_up",
+    "name": "manual_de_truques",
+    "file": "melhorias_level_up/manual_de_truques.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "melhorias_level_up",
+    "name": "dedo_cruzado",
+    "file": "melhorias_level_up/dedo_cruzado.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "melhorias_level_up",
+    "name": "bolso_furado",
+    "file": "melhorias_level_up/bolso_furado.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "melhorias_level_up",
+    "name": "saco_de_doces",
+    "file": "melhorias_level_up/saco_de_doces.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "melhorias_level_up",
+    "name": "curioso",
+    "file": "melhorias_level_up/curioso.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "algodao_doce",
+    "file": "itens_doceiro/algodao_doce.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "luvas_de_palhaco",
+    "file": "itens_doceiro/luvas_de_palhaco.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "estilingue",
+    "file": "itens_doceiro/estilingue.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "caixa_de_fosforos",
+    "file": "itens_doceiro/caixa_de_fosforos.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "chave_inglesa",
+    "file": "itens_doceiro/chave_inglesa.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "pe_de_coelho",
+    "file": "itens_doceiro/pe_de_coelho.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "tenis_veloz",
+    "file": "itens_doceiro/tenis_veloz.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "ima_de_fliperama",
+    "file": "itens_doceiro/ima_de_fliperama.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "colete_salva_vidas",
+    "file": "itens_doceiro/colete_salva_vidas.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "pilhas_novas",
+    "file": "itens_doceiro/pilhas_novas.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "maca_do_amor",
+    "file": "itens_doceiro/maca_do_amor.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "pipoca_quente",
+    "file": "itens_doceiro/pipoca_quente.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "ferro_de_marcar",
+    "file": "itens_doceiro/ferro_de_marcar.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "ingresso_dourado",
+    "file": "itens_doceiro/ingresso_dourado.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "mola_maluca",
+    "file": "itens_doceiro/mola_maluca.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "dente_de_plastico",
+    "file": "itens_doceiro/dente_de_plastico.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "mascara_de_protecao",
+    "file": "itens_doceiro/mascara_de_protecao.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "capa_preta",
+    "file": "itens_doceiro/capa_preta.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "luneta_torta",
+    "file": "itens_doceiro/luneta_torta.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "cinto_de_ferramentas",
+    "file": "itens_doceiro/cinto_de_ferramentas.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "coracao_de_pelucia",
+    "file": "itens_doceiro/coracao_de_pelucia.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "fogos_de_artificio",
+    "file": "itens_doceiro/fogos_de_artificio.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "soco_ingles_dourado",
+    "file": "itens_doceiro/soco_ingles_dourado.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "roda_da_fortuna",
+    "file": "itens_doceiro/roda_da_fortuna.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "bobina_tesla",
+    "file": "itens_doceiro/bobina_tesla.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "presas_de_cristal",
+    "file": "itens_doceiro/presas_de_cristal.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "escudo_de_carrossel",
+    "file": "itens_doceiro/escudo_de_carrossel.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "colheita_sinistra",
+    "file": "itens_doceiro/colheita_sinistra.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "pata_de_gato_preto",
+    "file": "itens_doceiro/pata_de_gato_preto.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "mira_de_parque",
+    "file": "itens_doceiro/mira_de_parque.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "cartola_do_mestre",
+    "file": "itens_doceiro/cartola_do_mestre.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "estrela_da_sorte",
+    "file": "itens_doceiro/estrela_da_sorte.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "coracao_imortal",
+    "file": "itens_doceiro/coracao_imortal.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "gerador_de_parque",
+    "file": "itens_doceiro/gerador_de_parque.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "isqueiro_infernal",
+    "file": "itens_doceiro/isqueiro_infernal.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "itens_doceiro",
+    "name": "armadura_de_lata",
+    "file": "itens_doceiro/armadura_de_lata.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "category": "sinergias",
+    "name": "doce",
+    "file": "sinergias/doce.png",
+    "width": 42,
+    "height": 42
+  },
+  {
+    "category": "sinergias",
+    "name": "fogo",
+    "file": "sinergias/fogo.png",
+    "width": 42,
+    "height": 42
+  },
+  {
+    "category": "sinergias",
+    "name": "circo",
+    "file": "sinergias/circo.png",
+    "width": 42,
+    "height": 42
+  },
+  {
+    "category": "sinergias",
+    "name": "mecanico",
+    "file": "sinergias/mecanico.png",
+    "width": 42,
+    "height": 42
+  },
+  {
+    "category": "sinergias",
+    "name": "sorte",
+    "file": "sinergias/sorte.png",
+    "width": 42,
+    "height": 42
+  },
+  {
+    "category": "sinergias",
+    "name": "vampiro",
+    "file": "sinergias/vampiro.png",
+    "width": 42,
+    "height": 42
+  },
+  {
+    "category": "sinergias",
+    "name": "pontaria",
+    "file": "sinergias/pontaria.png",
+    "width": 42,
+    "height": 42
+  },
+  {
+    "category": "coletaveis_hud",
+    "name": "doce_moeda",
+    "file": "coletaveis_hud/doce_moeda.png",
+    "width": 42,
+    "height": 42
+  },
+  {
+    "category": "coletaveis_hud",
+    "name": "esfera_magica",
+    "file": "coletaveis_hud/esfera_magica.png",
+    "width": 42,
+    "height": 42
+  },
+  {
+    "category": "coletaveis_hud",
+    "name": "cura",
+    "file": "coletaveis_hud/cura.png",
+    "width": 42,
+    "height": 42
+  },
+  {
+    "category": "coletaveis_hud",
+    "name": "cristal_xp",
+    "file": "coletaveis_hud/cristal_xp.png",
+    "width": 42,
+    "height": 42
+  },
+  {
+    "category": "coletaveis_hud",
+    "name": "botao_pausa",
+    "file": "coletaveis_hud/botao_pausa.png",
+    "width": 42,
+    "height": 42
+  }
+]
